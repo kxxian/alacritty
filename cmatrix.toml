@@ -1,0 +1,5 @@
+# Run this command below:
+# alacritty --config-file ~/.config/alacritty/cmatrix.toml -e cmatrix 
+[colors.primary]
+background = "#000000"
+foreground = "#00FF00"
